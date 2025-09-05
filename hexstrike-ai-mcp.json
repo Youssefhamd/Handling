@@ -1,0 +1,21 @@
+[
+  {
+    "description": "Automated Hacking",
+    "command": "/root/Tools/hexstrike-ai/hexstrike-env/bin/python3",
+    "args": [
+      "/root/Tools/hexstrike-ai/hexstrike_mcp.py",
+      "--server",
+      "http://192.168.80.131:8888"
+    ],
+    "isActive": true,
+    "approvalPolicy": "always",
+    "key": "hexstrike",
+    "type": "local",
+    "capabilities": [
+      "experimental",
+      "prompts",
+      "resources",
+      "tools"
+    ]
+  }
+]
